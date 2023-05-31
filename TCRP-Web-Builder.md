@@ -1,4 +1,4 @@
-Even early at the beggining of developing the CLI rploader.sh it became clear to me there is a need for a more simple way to build the loader.
+Even early at the beggining of developing the CLI rploader.sh it became clear to me that there is a need for a more simple way to build the loader.
 
 So I've experimented with a menu/interactive (dialog) based solution but even that was somehow difficult so my motivation got lost to furher develop that.
 
