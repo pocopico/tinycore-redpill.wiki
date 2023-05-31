@@ -13,7 +13,7 @@ Since version 0.9.4.6, it has become rather stable and has succesfully passed al
 1. DS923 : 7.1.1 -> 7.2.0
 1. DS2422 : 7.0.1 U6 -> 7.1.0 u4 -> 7.1.1 U5 -> 7.2.0 
 1. DS3622 : 7.0.1 U6 -> 7.1.0 u4 -> 7.1.1 U5 -> 7.2.0 
-1. DS3615xsp : 7.0.1 U6 -> 7.1.0 u4 -> 7.1.1 U5 -> 7.2.0 
+1. DS3615xsp : 7.0.1 U6 -> 7.1.0 u4 -> 7.1.1 U5 -> (7.1.1 will be the last version for this model)
 1. DS918p  : 7.0.1 U6 -> 7.1.0 u4 -> 7.1.1 U5 -> 7.2.0 
 1. DVA1622 : 7.0.1 U6 -> 7.1.0 u4 -> 7.1.1 U5 -> 7.2.0 
 1. DVA3221 : 7.0.1 U6 -> 7.1.0 u4 -> 7.1.1 U5 -> 7.2.0 
