@@ -6,7 +6,7 @@ After working for some time on improoving the cli builder and fix bugs, maintain
 
 So, I've started thinking again about my old plans to make it simpler for the novice user to build a loader and started mandling the TCRP Web Builder.
 
-Since version 0.9.4.6, it has become rather stable and has succesfully passed all tests for the below models :  
+Since version 0.9.4.8, it has become rather stable and has succesfully passed all tests for the below models :  
 
 1. DS1019+:      7.0.1 U6 -> 7.1.0 U4 -> 7.1.1 U5 -> 7.2.0
 1. DS1520+:      7.0.1 U6 -> 7.1.0 U4 -> 7.1.1 U5 -> 7.2.0
