@@ -8,19 +8,21 @@ So, I've started thinking again about my old plans to make it simpler for the no
 
 Since version 0.9.4.6, it has become rather stable and has succesfully passed all tests for the below models :  
 
-1. DS3617xsp : 7.0.1 U6 -> 7.1.0 u4 -> 7.1.1 U5 -> 7.2.0 
-1. DS920 : 7.0.1 U6 -> 7.1.0 u4 -> 7.1.1 U5 -> 7.2.0 
-1. DS923 : 7.1.1 -> 7.2.0
-1. DS2422 : 7.0.1 U6 -> 7.1.0 u4 -> 7.1.1 U5 -> 7.2.0 
-1. DS3622 : 7.0.1 U6 -> 7.1.0 u4 -> 7.1.1 U5 -> 7.2.0 
-1. DS3615xsp : 7.0.1 U6 -> 7.1.0 u4 -> 7.1.1 U5 -> (7.1.1 will be the last version for this model)
-1. DS918p  : 7.0.1 U6 -> 7.1.0 u4 -> 7.1.1 U5 -> 7.2.0 
-1. DVA1622 : 7.0.1 U6 -> 7.1.0 u4 -> 7.1.1 U5 -> 7.2.0 
-1. DVA3221 : 7.0.1 U6 -> 7.1.0 u4 -> 7.1.1 U5 -> 7.2.0 
-1. DS1621+ : 7.0.1 U6 -> 7.1.0 u4 -> 7.1.1 U5 -> 7.2.0 
-1. DS1520+ : 7.0.1 U6 -> 7.1.0 u4 -> 7.1.1 U5 -> 7.2.0 
-1. DS1621xs+:    7.0.1 u6 -> 7.1.0 U4 -> 7.1.1 U5 -> 7.2.0
-1. DS1019+:      7.0.1 u6 -> 7.1.0 U4 -> 7.1.1 U5 -> 7.2.0
+1. DS1019+:      7.0.1 U6 -> 7.1.0 U4 -> 7.1.1 U5 -> 7.2.0
+1. DS1520+:      7.0.1 U6 -> 7.1.0 U4 -> 7.1.1 U5 -> 7.2.0
+1. DS1621+:      7.0.1 U6 -> 7.1.0 U4 -> 7.1.1 U5 -> 7.2.0
+1. DS1621xs+:    7.0.1 U6 -> 7.1.0 U4 -> 7.1.1 U5 -> 7.2.0
+1. DS2422xs:     7.0.1 U6 -> 7.1.0 U4 -> 7.1.1 U5 -> 7.2.0
+1. DS3615xsp:    7.0.1 -> 7.1.0 -> 7.1.1 U5 (7.1.1 Will be the last version supported)
+1. DS3617xsp:    7.0.1 U6 -> 7.1.0 U4 -> 7.1.1 U5 -> 7.2.0
+1. DS3622xs:     7.0.1 U6 -> 7.1.0 U4 -> 7.1.1 U5 -> 7.2.0
+1. DS723p:       7.1.1 U3 -> 7.1.1 U6 -> 7.2.0 
+1. DS918p:       7.0.1 U6 -> 7.1.0 U4 -> 7.1.1 U5 -> 7.2.0
+1. DS920p:       7.0.1 U6 -> 7.1.0 U4 -> 7.1.1 U5 -> 7.2.0
+1. DS923p:       7.1.1 U5 -> 7.2.0
+1. DVA1622:      7.0.1 U6 -> 7.1.0 U4 -> 7.1.1 U5 -> 7.2.0
+1. DVA3221:      7.0.1 -> 7.1.0 -> 7.1.1 -> 7.2.0  
+
 
 
 Its still a work in progress and i need some feedback from the end users to furher add and improve the experience.
