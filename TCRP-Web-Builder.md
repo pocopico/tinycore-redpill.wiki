@@ -19,6 +19,9 @@ Since version 0.9.4.6, it has become rather stable and has succesfully passed al
 1. DVA3221 : 7.0.1 U6 -> 7.1.0 u4 -> 7.1.1 U5 -> 7.2.0 
 1. DS1621+ : 7.0.1 U6 -> 7.1.0 u4 -> 7.1.1 U5 -> 7.2.0 
 1. DS1520+ : 7.0.1 U6 -> 7.1.0 u4 -> 7.1.1 U5 -> 7.2.0 
+1. DS1621xs+:    7.0.1 u6 -> 7.1.0 U4 -> 7.1.1 U5 -> 7.2.0
+1. DS1019+:      7.0.1 u6 -> 7.1.0 U4 -> 7.1.1 U5 -> 7.2.0
+
 
 Its still a work in progress and i need some feedback from the end users to furher add and improve the experience.
 
