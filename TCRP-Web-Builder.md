@@ -16,7 +16,7 @@ Since version 0.9.4.8, it has become rather stable and has succesfully passed al
 1. DS3615xsp:    7.0.1 -> 7.1.0 -> 7.1.1 U5 (7.1.1 Will be the last version supported)
 1. DS3617xsp:    7.0.1 U6 -> 7.1.0 U4 -> 7.1.1 U5 -> 7.2.0
 1. DS3622xs:     7.0.1 U6 -> 7.1.0 U4 -> 7.1.1 U5 -> 7.2.0
-1. DS723p:       7.1.1 U3 -> 7.1.1 U6 -> 7.2.0 
+1. DS723p:       7.1.1 U2 -> 7.1.1 U6 -> 7.2.0 
 1. DS918p:       7.0.1 U6 -> 7.1.0 U4 -> 7.1.1 U5 -> 7.2.0
 1. DS920p:       7.0.1 U6 -> 7.1.0 U4 -> 7.1.1 U5 -> 7.2.0
 1. DS923p:       7.1.1 U5 -> 7.2.0
